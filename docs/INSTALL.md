@@ -91,14 +91,14 @@ already been installed. Verify the result before repeating the update.
 
 ## 6. Find the printer IP address
 
-Read the address from the printer's network settings or your router. The test
-printer used `192.168.50.113`; substitute the actual address below.
+Read the address from the printer's network settings or your router. Use it in
+place of `PRINTER_IP` below.
 
 ## 7. Verify SSH access
 
 ```sh
 ssh -i "$HOME/.ssh/fibreseek_owner_ed25519" \
-  anisoprint@192.168.50.113
+  anisoprint@PRINTER_IP
 ```
 
 Accept the host-key prompt only if the address is the intended printer. At the
@@ -120,7 +120,7 @@ Add the following to `~/.ssh/config`, replacing the address:
 
 ```sshconfig
 Host fs3 fibreseeker3
-    HostName 192.168.50.113
+    HostName PRINTER_IP
     User anisoprint
     IdentityFile ~/.ssh/fibreseek_owner_ed25519
     IdentitiesOnly yes
@@ -155,7 +155,7 @@ the touchscreen application can be restarted without rebooting Klipper:
 
 ```sh
 ssh -i "$HOME/.ssh/fibreseek_owner_ed25519" \
-  anisoprint@192.168.50.113 \
+  anisoprint@PRINTER_IP \
   'systemctl --user restart anisotouch'
 ```
 

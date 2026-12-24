@@ -70,7 +70,7 @@ A read-only diagnostic collector can capture printer state and the most useful
 logs through Moonraker without requiring SSH:
 
 ```sh
-python3 scripts/collect_diagnostics.py 192.168.50.113
+python3 scripts/collect_diagnostics.py PRINTER_IP
 ```
 
 It sends HTTP `GET` requests only, redacts common identifiers by default, and
