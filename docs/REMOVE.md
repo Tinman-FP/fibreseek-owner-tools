@@ -4,7 +4,7 @@ Connect using the key that is being removed:
 
 ```sh
 ssh -i "$HOME/.ssh/fibreseek_owner_ed25519" \
-  anisoprint@192.168.50.113
+  anisoprint@PRINTER_IP
 ```
 
 On the printer, first make a backup:

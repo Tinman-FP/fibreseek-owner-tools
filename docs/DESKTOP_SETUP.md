@@ -112,7 +112,7 @@ installed. Do not run the package twice before attempting verification.
 ## Verify access
 
 1. Return to the application and click **Next** until **Verify** is shown.
-2. Enter the printer IP address, such as `192.168.50.113`.
+2. Enter the printer IP address, such as `192.0.2.10`.
 3. Click **Verify Access**.
 4. Wait for all three checks:
    - Printer web API

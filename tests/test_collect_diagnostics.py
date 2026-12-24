@@ -16,9 +16,9 @@ SPEC.loader.exec_module(MODULE)
 
 class RedactionTests(unittest.TestCase):
     def test_text_redaction(self) -> None:
-        text = "host 192.168.50.113 mac aa:bb:cc:dd:ee:ff user@example.com"
+        text = "host 192.0.2.10 mac aa:bb:cc:dd:ee:ff user@example.com"
         result = MODULE.redact_text(text)
-        self.assertNotIn("192.168.50.113", result)
+        self.assertNotIn("192.0.2.10", result)
         self.assertNotIn("aa:bb:cc:dd:ee:ff", result)
         self.assertNotIn("user@example.com", result)
 
